@@ -1,0 +1,33 @@
+# Core Framework Dependencies
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
+
+# AI/ML Dependencies
+langchain
+langchain-google-genai
+langchain-community
+langgraph
+langsmith
+
+# Data Processing
+pandas
+numpy
+pydantic
+
+# Document Processing
+pypdf
+PyPDF2
+python-docx
+
+# Visualization
+plotly
+matplotlib
+
+# HTTP Requests
+requests
+httpx
+
+# Environment Management
+python-dotenv
